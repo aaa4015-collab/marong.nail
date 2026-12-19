@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f4ee">
+<title>MARONG NAIL | 김해 마롱네일</title>
+<meta name="description" content="김해 마롱네일 - 섬세한 디테일과 감각적인 네일 디자인">
+<style>
+:root{--bg:#f7f4ee;--paper:#fffefa;--ink:#39372f;--muted:#898477;--line:#e8e2d7;--accent:#a99472;--dark:#5d584e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans KR",sans-serif}a{color:inherit;text-decoration:none}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fffefaed;position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.logo{font:22px Georgia,serif;letter-spacing:.2em}.logo small{display:block;text-align:center;font:9px Arial;letter-spacing:.35em;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:25px;font-size:10px;letter-spacing:.13em;color:#716c61}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:#eee9df}.hero-copy{padding:90px 8vw 90px 12vw;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:10px;letter-spacing:.25em;color:var(--accent)}h1{font:clamp(48px,6vw,76px)/1.06 Georgia,serif;font-weight:400;margin:22px 0}.hero p{font-size:13px;line-height:2;color:#777267}.hero-img{background:linear-gradient(#0001,#0001),url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1400&q=85') center/cover;min-height:590px}
+.btn{display:inline-block;background:var(--dark);color:white;padding:14px 23px;font-size:10px;letter-spacing:.15em;margin-top:22px;width:max-content}
+section{padding:82px 7%}.head{text-align:center;margin-bottom:34px}.head h2{font:38px Georgia,serif;font-weight:400;margin:12px 0}.head p{font-size:11px;color:var(--muted)}
+.filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:28px}.filters button{border:1px solid #d8d0c2;background:transparent;border-radius:30px;padding:9px 17px;color:#777064;font-size:10px}.filters button.active{background:var(--dark);color:white}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:auto}.tile{background:white;border:1px solid var(--line);cursor:pointer}.tile img{width:100%;aspect-ratio:1/1.1;object-fit:cover;display:block}.tile div{padding:15px}.tile small{font-size:9px;color:var(--accent);letter-spacing:.15em}.tile h3{font-size:14px;font-weight:500;margin:8px 0 4px}.tile p{font-size:10px;color:var(--muted);margin:0}
+.about{background:#eeeae2;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.about-img{height:390px;background:url('https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=85') center/cover}.about h2{font:42px Georgia,serif;font-weight:400}.about p{font-size:12px;line-height:2;color:#777267}
+.prices{max-width:700px;margin:auto;border-top:1px solid var(--line)}.price{display:flex;justify-content:space-between;padding:20px 5px;border-bottom:1px solid var(--line);font-size:12px}.price b{font:16px Georgia,serif;font-weight:400}
+.booking{text-align:center;background:#5d584e;color:white}.booking p{font-size:12px;line-height:2;color:#e5e0d7}.booking .btn{border:1px solid #d4c5aa;background:transparent}
+footer{padding:28px 7%;background:#e8e2d8;color:#777064;font-size:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.detail{display:none;position:fixed;inset:0;background:#0009;z-index:8;align-items:center;justify-content:center;padding:18px}.detail.open{display:flex}.dialog{background:white;padding:22px;max-width:540px;width:100%;max-height:90vh;overflow:auto}.dialog img{width:100%;max-height:360px;object-fit:cover}.dialog button{float:right;border:0;background:none;font-size:24px}
+@media(max-width:700px){header{padding:15px 5%;height:auto;align-items:flex-start}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;max-width:65%;font-size:9px}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 9vw}.hero-img{min-height:330px}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.about{grid-template-columns:1fr}.about-img{height:290px}section{padding:62px 5%}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">MARONG<small>NAIL STUDIO</small></a><nav><a href="#gallery">ARTWORK</a><a href="#about">ABOUT</a><a href="#price">PRICE</a><a href="#booking">RESERVATION</a></nav></header>
+<main>
+<div class="hero"><div class="hero-copy"><span class="eyebrow">GIMHAE · NAIL STUDIO</span><h1>Beauty in<br>every detail.</h1><p>작은 디테일이 만드는 아름다움.<br>마롱네일에서 나만의 취향을 완성해 보세요.</p><a class="btn" href="#gallery">EXPLORE NAIL ART　↗</a></div><div class="hero-img" aria-label="네일 아트 이미지"></div></div>
+<section id="gallery"><div class="head"><span class="eyebrow">MARONG COLLECTION</span><h2>Nail Art Gallery</h2><p>마롱네일의 디자인을 만나보세요.</p></div>
+<div class="filters"><button class="active" data-filter="all">ALL</button><button data-filter="syrup">SHEER</button><button data-filter="magnet">MAGNET</button><button data-filter="french">FRENCH</button><button data-filter="art">ART</button></div>
+<div class="gallery">
+<article class="tile" data-cat="magnet" data-title="오로라 자석" data-desc="은은한 자석 광택과 투명한 레이어가 어우러진 디자인입니다."><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>MAGNET · 01</small><h3>오로라 자석</h3><p>빛에 따라 달라지는 은은한 무드</p></div></article>
+<article class="tile" data-cat="syrup" data-title="밀크 시럽" data-desc="맑고 부드러운 컬러감의 데일리 디자인입니다."><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>SHEER · 02</small><h3>밀크 시럽</h3><p>깨끗하고 여리한 뉴트럴 컬러</p></div></article>
+<article class="tile" data-cat="art" data-title="글레이즈 포인트" data-desc="입체적인 포인트와 섬세한 광택을 더한 디자인입니다."><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>ART · 03</small><h3>글레이즈 포인트</h3><p>감각적인 텍스처와 포인트</p></div></article>
+<article class="tile" data-cat="french" data-title="소프트 프렌치" data-desc="손끝에 섬세한 라인을 더한 클래식 프렌치입니다."><img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>FRENCH · 04</small><h3>소프트 프렌치</h3><p>절제된 라인의 클래식 무드</p></div></article>
+<article class="tile" data-cat="magnet" data-title="샴페인 글로우" data-desc="샴페인 베이지 톤에 은은한 자석 펄을 담았습니다."><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>MAGNET · 05</small><h3>샴페인 글로우</h3><p>차분하게 반짝이는 베이지 톤</p></div></article>
+<article class="tile" data-cat="art" data-title="미니멀 라인" data-desc="간결한 선과 여백의 조화가 돋보이는 디자인입니다."><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85" alt="네일 디자인"><div><small>ART · 06</small><h3>미니멀 라인</h3><p>담백하고 유니크한 포인트</p></div></article>
+</div></section>
+<section class="about" id="about"><div class="about-img"></div><div><span class="eyebrow">ABOUT MARONG</span><h2>Everyday,<br>your own mood.</h2><p>마롱네일은 섬세한 시술과 감각적인 디자인으로 손끝의 작은 아름다움을 완성합니다. 편안한 공간에서 나에게 어울리는 컬러와 디자인을 찾아보세요.</p><p><b>MARONG NAIL · 김해</b></p></div></section>
+<section id="price"><div class="head"><span class="eyebrow">PRICE GUIDE</span><h2>Price List</h2><p>기본 가격 안내 · 디자인 및 손톱 상태에 따라 추가 비용이 발생할 수 있습니다.</p></div><div class="prices"><div class="price"><span>기본 젤 네일</span><b>30,000원~</b></div><div class="price"><span>자석 젤</span><b>상담 후 안내</b></div><div class="price"><span>아트 디자인</span><b>디자인별 상이</b></div><div class="price"><span>젤 제거</span><b>상담 후 안내</b></div></div></section>
+<section class="booking" id="booking"><span class="eyebrow">MAKE A RESERVATION</span><h2 style="font:38px Georgia,serif;font-weight:400">Your moment, your nails.</h2><p>원하는 디자인을 고르셨나요?<br>예약 및 문의는 인스타그램 DM으로 연락 주세요.</p><a class="btn" href="https://www.instagram.com/marong.nail/" target="_blank" rel="noopener">INSTAGRAM DM　↗</a></section>
+</main><footer><span>© MARONG NAIL STUDIO</span><span>GIMHAE, KOREA　·　@marong.nail</span></footer>
+<div class="detail" id="detail"><div class="dialog"><button id="close">×</button><h2 id="dtitle" style="font:26px Georgia,serif;font-weight:400"></h2><img id="dimg" alt=""><p id="ddesc" style="font-size:12px;line-height:1.8;color:#777"></p><a class="btn" href="https://www.instagram.com/marong.nail/" target="_blank">이 디자인 문의하기 ↗</a></div></div>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tile').forEach(c=>c.style.display=b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter?'':'none')}));
+document.querySelectorAll('.tile').forEach(c=>c.addEventListener('click',()=>{document.getElementById('dtitle').textContent=c.dataset.title;document.getElementById('dimg').src=c.querySelector('img').src;document.getElementById('ddesc').textContent=c.dataset.desc;document.getElementById('detail').classList.add('open')}));
+document.getElementById('close').onclick=()=>document.getElementById('detail').classList.remove('open');document.getElementById('detail').onclick=e=>{if(e.target.id==='detail')e.currentTarget.classList.remove('open')};
+</script>
+</body></html>
